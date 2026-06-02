@@ -218,7 +218,8 @@ The pipeline automatically runs these checks at the end:
 
 ---
 
-## 👤 Author
+## 👤 Author  - Abhijeet Thorushe
+
 
 **NeoStats Data Engineering Assessment**  
 ABC Retail Solutions — Retail Sales Pipeline  
