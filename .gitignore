@@ -1,0 +1,39 @@
+# ── Python cache ──────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ───────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Logs ──────────────────────────────────────
+*.log
+pipeline.log
+
+# ── Jupyter checkpoints ────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ── OS files ──────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ──────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── Secrets / credentials ─────────────────────
+.env
+*.key
+secrets.json
+
+# ── Large output data (optional — comment out if you want to track) ──
+# Data/curated_retail_data.csv
+# Data/kpi_*.csv

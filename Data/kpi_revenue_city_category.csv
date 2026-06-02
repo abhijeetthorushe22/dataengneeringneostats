@@ -1,0 +1,21 @@
+city,category,total_revenue
+Chennai,Electronics,150122500.0
+Delhi,Electronics,139162500.0
+Hyderabad,Electronics,136408000.0
+Mumbai,Electronics,125500750.0
+Bangalore,Electronics,123268750.0
+Delhi,Furniture,53363000.0
+Mumbai,Home Appliances,49249000.0
+Hyderabad,Furniture,48289000.0
+Mumbai,Furniture,48023500.0
+Bangalore,Furniture,47716500.0
+Chennai,Home Appliances,46563250.0
+Delhi,Home Appliances,46100750.0
+Chennai,Furniture,46021000.0
+Hyderabad,Home Appliances,44523250.0
+Bangalore,Home Appliances,42589000.0
+Hyderabad,Clothing,3661230.0
+Mumbai,Clothing,3567215.0
+Delhi,Clothing,3396280.0
+Chennai,Clothing,3321550.0
+Bangalore,Clothing,3146260.0
